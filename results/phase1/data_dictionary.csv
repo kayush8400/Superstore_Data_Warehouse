@@ -1,0 +1,22 @@
+﻿source_header,field,logical_type,observed_type,role,description,rows,blank_rows,nonblank_rows,distinct_nonblank_raw_values,valid_nonblank_rows,example_raw_value,notes
+Row ID,Row ID,integer,integer,line identifier,Source identifier for a sales line. Candidate fact grain.,9994,0,9994,9994,9994,1,9994 valid integer values
+Order ID,Order ID,text,text (lexical),transaction identifier,Business order identifier shared by its lines.,9994,0,9994,5009,9994,CA-2016-152156,
+Order Date,Order Date,date,date,order date role,Calendar date on which the order was placed.,9994,0,9994,1237,9994,11/8/2016,9994 valid dates
+Ship Date,Ship Date,date,date,ship date role,Calendar date on which the order shipped.,9994,0,9994,1334,9994,11/11/2016,9994 valid dates
+Ship Mode,Ship Mode,text,text (lexical),ship mode attribute,Shipping service selected for the line.,9994,0,9994,4,9994,Second Class,
+Customer ID,Customer ID,text,text (lexical),customer identifier,Business identifier supplied for a customer.,9994,0,9994,793,9994,CG-12520,
+Customer Name,Customer Name,text,text (lexical),customer attribute,Customer name recorded on the order.,9994,0,9994,793,9994,Claire Gute,
+Segment,Segment,text,text (lexical),customer attribute,Customer market segment recorded on the order.,9994,0,9994,3,9994,Consumer,
+Country,Country,text,text (lexical),geography attribute,Destination country.,9994,0,9994,1,9994,United States,
+City,City,text,text (lexical),geography attribute,Destination city.,9994,0,9994,531,9994,Henderson,
+State,State,text,text (lexical),geography attribute,Destination state.,9994,0,9994,49,9994,Kentucky,
+Postal Code,Postal Code,text,text (lexical),geography identifier,Destination postal code. Leading zeros are significant.,9994,0,9994,631,9994,42420,
+Region,Region,text,text (lexical),geography attribute,Reporting region of the destination.,9994,0,9994,4,9994,South,
+Product ID,Product ID,text,text (lexical),product identifier,Source product identifier. Check its descriptive variants.,9994,0,9994,1862,9994,FUR-BO-10001798,
+Category,Category,text,text (lexical),product attribute,Broad product grouping.,9994,0,9994,3,9994,Furniture,
+Sub-Category,Sub-Category,text,text (lexical),product attribute,Product grouping within its category.,9994,0,9994,17,9994,Bookcases,
+Product Name,Product Name,text,text (lexical),product attribute,Product description recorded on the line.,9994,0,9994,1850,9994,Bush Somerset Collection Bookcase,
+Sales,Sales,decimal,decimal,additive measure,Line sales amount in source currency units.,9994,0,9994,5825,9994,261.96,9994 valid decimal values
+Quantity,Quantity,integer,integer,additive measure,Number of units on the line.,9994,0,9994,14,9994,2,9994 valid integer values
+Discount,Discount,decimal,decimal,nonadditive measure,Line discount expressed as a fraction. Averaging requires a defined weighting.,9994,0,9994,12,9994,0,9994 valid decimal values
+Profit,Profit,decimal,decimal,additive measure,Line profit in source currency units. Losses have negative values.,9994,0,9994,7287,9994,41.9136,9994 valid decimal values

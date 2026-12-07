@@ -1,0 +1,20 @@
+Test,Expected,Actual,Status
+Row count,9994,9994,PASS
+Unique fact keys,9994,9994,PASS
+Dim_Date key 2 orphans,0,0,PASS
+Dim_Date unique keys,1464,1464,PASS
+Dim_Date key 3 orphans,0,0,PASS
+Dim_Date unique keys,1464,1464,PASS
+Dim_Customer key 4 orphans,0,0,PASS
+Dim_Customer unique keys,793,793,PASS
+Dim_Product key 5 orphans,0,0,PASS
+Dim_Product unique keys,1894,1894,PASS
+Dim_Geography key 6 orphans,0,0,PASS
+Dim_Geography unique keys,632,632,PASS
+Dim_Ship_Mode key 7 orphans,0,0,PASS
+Dim_Ship_Mode unique keys,4,4,PASS
+Sales,2297200.8603,2297200.8603,PASS
+Quantity,37873,37873,PASS
+Profit,286397.0217,286397.0217,PASS
+Null fact cells,0,0,PASS
+Negative shipping days,0,0,PASS

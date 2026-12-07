@@ -1,0 +1,219 @@
+{
+  "source": "Superstore.csv",
+  "sha256": "58fb59c63089e564d835e4aabe19d371757de1137a5bf1888243ae386c4b7a97",
+  "decoding_used": "cp1252",
+  "date_formats_used": [
+    "%m/%d/%Y",
+    "%Y-%m-%d"
+  ],
+  "rows": 9994,
+  "columns": 21,
+  "expected_shape_from_brief": [
+    9994,
+    21
+  ],
+  "libraries": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  },
+  "matches_expected_shape": true,
+  "headers_in_file_order": [
+    "Row ID",
+    "Order ID",
+    "Order Date",
+    "Ship Date",
+    "Ship Mode",
+    "Customer ID",
+    "Customer Name",
+    "Segment",
+    "Country",
+    "City",
+    "State",
+    "Postal Code",
+    "Region",
+    "Product ID",
+    "Category",
+    "Sub-Category",
+    "Product Name",
+    "Sales",
+    "Quantity",
+    "Discount",
+    "Profit"
+  ],
+  "extra_headers": [],
+  "blank_counts": {
+    "Row ID": 0,
+    "Order ID": 0,
+    "Order Date": 0,
+    "Ship Date": 0,
+    "Ship Mode": 0,
+    "Customer ID": 0,
+    "Customer Name": 0,
+    "Segment": 0,
+    "Country": 0,
+    "City": 0,
+    "State": 0,
+    "Postal Code": 0,
+    "Region": 0,
+    "Product ID": 0,
+    "Category": 0,
+    "Sub-Category": 0,
+    "Product Name": 0,
+    "Sales": 0,
+    "Quantity": 0,
+    "Discount": 0,
+    "Profit": 0
+  },
+  "date_ranges": {
+    "Order Date": {
+      "min": "2014-01-03",
+      "max": "2017-12-30",
+      "valid_rows": 9994,
+      "month_first_only_rows": 5952,
+      "day_first_only_rows": 0,
+      "ambiguous_day_month_rows": 3683
+    },
+    "Ship Date": {
+      "min": "2014-01-07",
+      "max": "2018-01-05",
+      "valid_rows": 9994,
+      "month_first_only_rows": 6096,
+      "day_first_only_rows": 0,
+      "ambiguous_day_month_rows": 3554
+    }
+  },
+  "duration_days": {
+    "valid_pairs": 9994,
+    "min": 0,
+    "max": 7,
+    "negative_pairs": 0
+  },
+  "categorical_levels": {
+    "Ship Mode": 4,
+    "Segment": 3,
+    "Country": 1,
+    "City": 531,
+    "State": 49,
+    "Region": 4,
+    "Category": 3,
+    "Sub-Category": 17
+  },
+  "natural_key_checks": {
+    "Row ID": {
+      "attributes_tested": [
+        "Order ID",
+        "Order Date",
+        "Ship Date",
+        "Ship Mode",
+        "Customer ID",
+        "Customer Name",
+        "Segment",
+        "Country",
+        "City",
+        "State",
+        "Postal Code",
+        "Region",
+        "Product ID",
+        "Category",
+        "Sub-Category",
+        "Product Name",
+        "Sales",
+        "Quantity",
+        "Discount",
+        "Profit"
+      ],
+      "distinct_nonblank_keys": 9994,
+      "repeated_keys": 0,
+      "keys_with_multiple_attribute_sets": 0
+    },
+    "Customer ID": {
+      "attributes_tested": [
+        "Customer Name",
+        "Segment"
+      ],
+      "distinct_nonblank_keys": 793,
+      "repeated_keys": 788,
+      "keys_with_multiple_attribute_sets": 0
+    },
+    "Product ID": {
+      "attributes_tested": [
+        "Product Name",
+        "Category",
+        "Sub-Category"
+      ],
+      "distinct_nonblank_keys": 1862,
+      "repeated_keys": 1771,
+      "keys_with_multiple_attribute_sets": 32,
+      "distinct_raw_product_tuples": 1894
+    },
+    "Order ID": {
+      "attributes_tested": [
+        "Order Date",
+        "Customer ID"
+      ],
+      "distinct_nonblank_keys": 5009,
+      "repeated_keys": 2471,
+      "keys_with_multiple_attribute_sets": 0
+    },
+    "Sub-Category": {
+      "attributes_tested": [
+        "Category"
+      ],
+      "distinct_nonblank_keys": 17,
+      "repeated_keys": 17,
+      "keys_with_multiple_attribute_sets": 0
+    }
+  },
+  "tuple_checks": {
+    "all_fields": {
+      "distinct_tuples": 9994,
+      "repeated_tuples": 0,
+      "extra_occurrences": 0
+    },
+    "all_except_row_id": {
+      "distinct_tuples": 9993,
+      "repeated_tuples": 1,
+      "extra_occurrences": 1
+    },
+    "order_product": {
+      "distinct_tuples": 9986,
+      "repeated_tuples": 8,
+      "extra_occurrences": 8
+    },
+    "geography": {
+      "distinct_tuples": 632,
+      "repeated_tuples": 554,
+      "extra_occurrences": 9362
+    }
+  },
+  "order_line_distribution": {
+    "single_line_orders": 2538,
+    "multi_line_orders": 2471,
+    "median_lines_per_order": 1.0,
+    "max_lines_per_order": 14
+  },
+  "max_decimal_places": {
+    "Sales": 4,
+    "Quantity": 0,
+    "Discount": 2,
+    "Profit": 4
+  },
+  "row_id_confirms_candidate_grain": true,
+  "postal_nonblank_length_frequencies": {
+    "4": 438,
+    "5": 9556
+  },
+  "postal_values_starting_with_zero_rows": 11,
+  "additive_totals_over_valid_values": {
+    "Sales": "2297200.8603",
+    "Quantity": "37873",
+    "Profit": "286397.0217"
+  },
+  "issue_counts": {
+    "identifier_variants": 32,
+    "iqr_outlier": 4074,
+    "matching_non_id_fields": 1,
+    "us_postal_format": 438,
+    "whitespace": 241
+  }
+}

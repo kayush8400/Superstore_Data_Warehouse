@@ -1,0 +1,613 @@
+﻿field,value,rows,percent_of_all_rows
+Ship Mode,Standard Class,5968,59.7158
+Ship Mode,Second Class,1945,19.4617
+Ship Mode,First Class,1538,15.3892
+Ship Mode,Same Day,543,5.4333
+Segment,Consumer,5191,51.9412
+Segment,Corporate,3020,30.2181
+Segment,Home Office,1783,17.8407
+Country,United States,9994,100.0
+City,New York City,915,9.1555
+City,Los Angeles,747,7.4745
+City,Philadelphia,537,5.3732
+City,San Francisco,510,5.1031
+City,Seattle,428,4.2826
+City,Houston,377,3.7723
+City,Chicago,314,3.1419
+City,Columbus,222,2.2213
+City,San Diego,170,1.701
+City,Springfield,163,1.631
+City,Dallas,157,1.5709
+City,Jacksonville,125,1.2508
+City,Detroit,115,1.1507
+City,Newark,95,0.9506
+City,Richmond,90,0.9005
+City,Jackson,82,0.8205
+City,Columbia,81,0.8105
+City,Aurora,68,0.6804
+City,Phoenix,63,0.6304
+City,Long Beach,61,0.6104
+City,Arlington,60,0.6004
+City,San Antonio,59,0.5904
+City,Louisville,57,0.5703
+City,Miami,57,0.5703
+City,Rochester,53,0.5303
+City,Charlotte,52,0.5203
+City,Henderson,51,0.5103
+City,Lakewood,49,0.4903
+City,Lancaster,46,0.4603
+City,Fairfield,45,0.4503
+City,Milwaukee,45,0.4503
+City,Denver,44,0.4403
+City,Lawrence,44,0.4403
+City,Baltimore,43,0.4303
+City,Cleveland,42,0.4203
+City,Pasadena,42,0.4203
+City,San Jose,42,0.4203
+City,Fayetteville,41,0.4102
+City,Salem,40,0.4002
+City,Atlanta,39,0.3902
+City,Austin,39,0.3902
+City,Franklin,37,0.3702
+City,Huntsville,36,0.3602
+City,Tampa,36,0.3602
+City,Wilmington,36,0.3602
+City,Decatur,35,0.3502
+City,Toledo,32,0.3202
+City,Tucson,32,0.3202
+City,Concord,31,0.3102
+City,Lafayette,31,0.3102
+City,Providence,31,0.3102
+City,Memphis,30,0.3002
+City,Oceanside,30,0.3002
+City,Clinton,29,0.2902
+City,Nashville,29,0.2902
+City,Troy,29,0.2902
+City,Mesa,28,0.2802
+City,Omaha,28,0.2802
+City,Anaheim,27,0.2702
+City,Fort Worth,27,0.2702
+City,Fresno,26,0.2602
+City,Oakland,26,0.2602
+City,Roseville,26,0.2602
+City,Tulsa,26,0.2602
+City,Burlington,25,0.2502
+City,Colorado Springs,25,0.2502
+City,Auburn,24,0.2401
+City,Knoxville,24,0.2401
+City,Little Rock,24,0.2401
+City,Portland,24,0.2401
+City,Smyrna,24,0.2401
+City,Glendale,23,0.2301
+City,Indianapolis,23,0.2301
+City,Minneapolis,23,0.2301
+City,Oklahoma City,23,0.2301
+City,Peoria,23,0.2301
+City,Everett,22,0.2201
+City,Lakeland,22,0.2201
+City,Raleigh,22,0.2201
+City,Akron,21,0.2101
+City,Florence,21,0.2101
+City,Monroe,21,0.2101
+City,Marion,20,0.2001
+City,Paterson,20,0.2001
+City,Quincy,20,0.2001
+City,Des Moines,19,0.1901
+City,Dover,19,0.1901
+City,El Paso,19,0.1901
+City,Mcallen,19,0.1901
+City,Chesapeake,18,0.1801
+City,Hialeah,18,0.1801
+City,Roswell,18,0.1801
+City,Cincinnati,17,0.1701
+City,Tallahassee,17,0.1701
+City,Westminster,17,0.1701
+City,Alexandria,16,0.1601
+City,Bakersfield,16,0.1601
+City,Brentwood,16,0.1601
+City,Chester,16,0.1601
+City,Cranston,16,0.1601
+City,Inglewood,16,0.1601
+City,Lowell,16,0.1601
+City,North Las Vegas,16,0.1601
+City,Redlands,16,0.1601
+City,Virginia Beach,16,0.1601
+City,Bloomington,15,0.1501
+City,Carrollton,15,0.1501
+City,Fort Lauderdale,15,0.1501
+City,Gilbert,15,0.1501
+City,Lakeville,15,0.1501
+City,Plano,15,0.1501
+City,Yonkers,15,0.1501
+City,Albuquerque,14,0.1401
+City,Dublin,14,0.1401
+City,Edmonds,14,0.1401
+City,Pembroke Pines,14,0.1401
+City,Riverside,14,0.1401
+City,Saint Petersburg,14,0.1401
+City,Sandy Springs,14,0.1401
+City,Santa Ana,14,0.1401
+City,Bristol,13,0.1301
+City,Grand Prairie,13,0.1301
+City,Greensboro,13,0.1301
+City,Kent,13,0.1301
+City,Laredo,13,0.1301
+City,Las Vegas,13,0.1301
+City,Plainfield,13,0.1301
+City,Sacramento,13,0.1301
+City,Tempe,13,0.1301
+City,Trenton,13,0.1301
+City,Westland,13,0.1301
+City,Johnson City,12,0.1201
+City,Midland,12,0.1201
+City,Newport News,12,0.1201
+City,Scottsdale,12,0.1201
+City,Carlsbad,11,0.1101
+City,Chico,11,0.1101
+City,Costa Mesa,11,0.1101
+City,Hampton,11,0.1101
+City,Hempstead,11,0.1101
+City,Hollywood,11,0.1101
+City,Jonesboro,11,0.1101
+City,Manchester,11,0.1101
+City,Meriden,11,0.1101
+City,Mobile,11,0.1101
+City,Murfreesboro,11,0.1101
+City,Orlando,11,0.1101
+City,Plantation,11,0.1101
+City,Redmond,11,0.1101
+City,Rockford,11,0.1101
+City,Skokie,11,0.1101
+City,Waterbury,11,0.1101
+City,Amarillo,10,0.1001
+City,Belleville,10,0.1001
+City,Bowling Green,10,0.1001
+City,Boynton Beach,10,0.1001
+City,Buffalo,10,0.1001
+City,Chattanooga,10,0.1001
+City,Freeport,10,0.1001
+City,La Porte,10,0.1001
+City,Madison,10,0.1001
+City,Montgomery,10,0.1001
+City,Moreno Valley,10,0.1001
+City,Parma,10,0.1001
+City,Provo,10,0.1001
+City,Saint Charles,10,0.1001
+City,Suffolk,10,0.1001
+City,Thornton,10,0.1001
+City,Washington,10,0.1001
+City,Watertown,10,0.1001
+City,Waynesboro,10,0.1001
+City,Apple Valley,9,0.0901
+City,Durham,9,0.0901
+City,Greenville,9,0.0901
+City,Hattiesburg,9,0.0901
+City,Kenosha,9,0.0901
+City,Lorain,9,0.0901
+City,Medina,9,0.0901
+City,Middletown,9,0.0901
+City,New Rochelle,9,0.0901
+City,Orem,9,0.0901
+City,Oxnard,9,0.0901
+City,San Bernardino,9,0.0901
+City,Sioux Falls,9,0.0901
+City,Superior,9,0.0901
+City,Athens,8,0.08
+City,Coral Springs,8,0.08
+City,Corpus Christi,8,0.08
+City,Eagan,8,0.08
+City,Fremont,8,0.08
+City,Georgetown,8,0.08
+City,Great Falls,8,0.08
+City,Irving,8,0.08
+City,Lansing,8,0.08
+City,Miramar,8,0.08
+City,Mount Vernon,8,0.08
+City,Naperville,8,0.08
+City,Parker,8,0.08
+City,Perth Amboy,8,0.08
+City,Pueblo,8,0.08
+City,Redondo Beach,8,0.08
+City,Salinas,8,0.08
+City,Salt Lake City,8,0.08
+City,Santa Barbara,8,0.08
+City,Tigard,8,0.08
+City,Utica,8,0.08
+City,Vineland,8,0.08
+City,Allentown,7,0.07
+City,Apopka,7,0.07
+City,Asheville,7,0.07
+City,Brownsville,7,0.07
+City,Chandler,7,0.07
+City,Clarksville,7,0.07
+City,Danville,7,0.07
+City,Fargo,7,0.07
+City,Fort Collins,7,0.07
+City,Grand Rapids,7,0.07
+City,Harrisonburg,7,0.07
+City,Highland Park,7,0.07
+City,Marietta,7,0.07
+City,Morristown,7,0.07
+City,Pleasant Grove,7,0.07
+City,Pocatello,7,0.07
+City,Pomona,7,0.07
+City,Revere,7,0.07
+City,Round Rock,7,0.07
+City,Southaven,7,0.07
+City,Spokane,7,0.07
+City,Wheeling,7,0.07
+City,Wichita,7,0.07
+City,Avondale,6,0.06
+City,Bellevue,6,0.06
+City,Bolingbrook,6,0.06
+City,Bossier City,6,0.06
+City,Bryan,6,0.06
+City,Cambridge,6,0.06
+City,Cary,6,0.06
+City,Dearborn Heights,6,0.06
+City,Des Plaines,6,0.06
+City,Eau Claire,6,0.06
+City,Eugene,6,0.06
+City,Hackensack,6,0.06
+City,Huntington Beach,6,0.06
+City,Lake Forest,6,0.06
+City,League City,6,0.06
+City,Leominster,6,0.06
+City,Lubbock,6,0.06
+City,Macon,6,0.06
+City,Mentor,6,0.06
+City,Milford,6,0.06
+City,Orange,6,0.06
+City,Overland Park,6,0.06
+City,Pasco,6,0.06
+City,Passaic,6,0.06
+City,Port Arthur,6,0.06
+City,Rome,6,0.06
+City,Saginaw,6,0.06
+City,Santa Clara,6,0.06
+City,South Bend,6,0.06
+City,Stockton,6,0.06
+City,Sunnyvale,6,0.06
+City,Vallejo,6,0.06
+City,Waco,6,0.06
+City,Westfield,6,0.06
+City,Wilson,6,0.06
+City,Ann Arbor,5,0.05
+City,Bangor,5,0.05
+City,Beaumont,5,0.05
+City,Bedford,5,0.05
+City,Bethlehem,5,0.05
+City,Broken Arrow,5,0.05
+City,Broomfield,5,0.05
+City,Camarillo,5,0.05
+City,Carol Stream,5,0.05
+City,Dearborn,5,0.05
+City,Deltona,5,0.05
+City,East Orange,5,0.05
+City,Encinitas,5,0.05
+City,Garden City,5,0.05
+City,Gresham,5,0.05
+City,Harlingen,5,0.05
+City,Hendersonville,5,0.05
+City,La Crosse,5,0.05
+City,Logan,5,0.05
+City,Mesquite,5,0.05
+City,Mission Viejo,5,0.05
+City,Murray,5,0.05
+City,New Bedford,5,0.05
+City,Odessa,5,0.05
+City,Olathe,5,0.05
+City,Olympia,5,0.05
+City,Palm Coast,5,0.05
+City,Reading,5,0.05
+City,Rockville,5,0.05
+City,Saint Louis,5,0.05
+City,Thousand Oaks,5,0.05
+City,Tyler,5,0.05
+City,Vancouver,5,0.05
+City,Warwick,5,0.05
+City,West Jordan,5,0.05
+City,Woodstock,5,0.05
+City,York,5,0.05
+City,Allen,4,0.04
+City,Andover,4,0.04
+City,Arvada,4,0.04
+City,Boise,4,0.04
+City,Coppell,4,0.04
+City,Covington,4,0.04
+City,Daytona Beach,4,0.04
+City,Elmhurst,4,0.04
+City,Evanston,4,0.04
+City,Garland,4,0.04
+City,Gastonia,4,0.04
+City,Green Bay,4,0.04
+City,Greenwood,4,0.04
+City,Haltom City,4,0.04
+City,Hamilton,4,0.04
+City,Hesperia,4,0.04
+City,Hillsboro,4,0.04
+City,Hoover,4,0.04
+City,Hot Springs,4,0.04
+City,Laguna Niguel,4,0.04
+City,Lawton,4,0.04
+City,Lewiston,4,0.04
+City,Loveland,4,0.04
+City,Maple Grove,4,0.04
+City,Medford,4,0.04
+City,Meridian,4,0.04
+City,Morgan Hill,4,0.04
+City,Muskogee,4,0.04
+City,New Albany,4,0.04
+City,Noblesville,4,0.04
+City,Norwich,4,0.04
+City,Pharr,4,0.04
+City,Rancho Cucamonga,4,0.04
+City,Reno,4,0.04
+City,San Angelo,4,0.04
+City,San Marcos,4,0.04
+City,Sheboygan,4,0.04
+City,Tamarac,4,0.04
+City,Temecula,4,0.04
+City,Torrance,4,0.04
+City,Visalia,4,0.04
+City,Wausau,4,0.04
+City,Woonsocket,4,0.04
+City,Yuma,4,0.04
+City,Bayonne,3,0.03
+City,Bellingham,3,0.03
+City,Beverly,3,0.03
+City,Boca Raton,3,0.03
+City,Burbank,3,0.03
+City,Caldwell,3,0.03
+City,Canton,3,0.03
+City,Chula Vista,3,0.03
+City,College Station,3,0.03
+City,Cuyahoga Falls,3,0.03
+City,Delray Beach,3,0.03
+City,Draper,3,0.03
+City,Dubuque,3,0.03
+City,East Point,3,0.03
+City,Edinburg,3,0.03
+City,Escondido,3,0.03
+City,Farmington,3,0.03
+City,Gulfport,3,0.03
+City,Helena,3,0.03
+City,Holland,3,0.03
+City,Homestead,3,0.03
+City,Lake Charles,3,0.03
+City,Las Cruces,3,0.03
+City,Lebanon,3,0.03
+City,Lincoln Park,3,0.03
+City,Longmont,3,0.03
+City,Longview,3,0.03
+City,Malden,3,0.03
+City,Manteca,3,0.03
+City,Mason,3,0.03
+City,Modesto,3,0.03
+City,Niagara Falls,3,0.03
+City,Oak Park,3,0.03
+City,Oswego,3,0.03
+City,Park Ridge,3,0.03
+City,Pearland,3,0.03
+City,Pompano Beach,3,0.03
+City,Port Saint Lucie,3,0.03
+City,Renton,3,0.03
+City,Saint Cloud,3,0.03
+City,San Gabriel,3,0.03
+City,Sierra Vista,3,0.03
+City,Sparks,3,0.03
+City,Sterling Heights,3,0.03
+City,Taylor,3,0.03
+City,Texas City,3,0.03
+City,The Colony,3,0.03
+City,Thomasville,3,0.03
+City,Urbandale,3,0.03
+City,West Palm Beach,3,0.03
+City,Woodbury,3,0.03
+City,Woodland,3,0.03
+City,Altoona,2,0.02
+City,Appleton,2,0.02
+City,Bozeman,2,0.02
+City,Bridgeton,2,0.02
+City,Buffalo Grove,2,0.02
+City,Bullhead City,2,0.02
+City,Cedar Hill,2,0.02
+City,Charlottesville,2,0.02
+City,Clifton,2,0.02
+City,Clovis,2,0.02
+City,Coachella,2,0.02
+City,Coon Rapids,2,0.02
+City,Coral Gables,2,0.02
+City,Cottage Grove,2,0.02
+City,Edmond,2,0.02
+City,El Cajon,2,0.02
+City,Elkhart,2,0.02
+City,Englewood,2,0.02
+City,Frankfort,2,0.02
+City,Frisco,2,0.02
+City,Gaithersburg,2,0.02
+City,Gladstone,2,0.02
+City,Grapevine,2,0.02
+City,Greeley,2,0.02
+City,Grove City,2,0.02
+City,Hickory,2,0.02
+City,Independence,2,0.02
+City,Jamestown,2,0.02
+City,Kenner,2,0.02
+City,Kirkwood,2,0.02
+City,La Mesa,2,0.02
+City,Laurel,2,0.02
+City,Lehi,2,0.02
+City,Lodi,2,0.02
+City,Mansfield,2,0.02
+City,Marlborough,2,0.02
+City,Marysville,2,0.02
+City,Mishawaka,2,0.02
+City,Moorhead,2,0.02
+City,Mount Pleasant,2,0.02
+City,Nashua,2,0.02
+City,New Brunswick,2,0.02
+City,New Castle,2,0.02
+City,Norman,2,0.02
+City,North Charleston,2,0.02
+City,North Miami,2,0.02
+City,Owensboro,2,0.02
+City,Pine Bluff,2,0.02
+City,Rapid City,2,0.02
+City,Richardson,2,0.02
+City,Rio Rancho,2,0.02
+City,Royal Oak,2,0.02
+City,Saint Paul,2,0.02
+City,San Clemente,2,0.02
+City,Sanford,2,0.02
+City,Santa Fe,2,0.02
+City,Shelton,2,0.02
+City,Summerville,2,0.02
+City,Texarkana,2,0.02
+City,Tuscaloosa,2,0.02
+City,Twin Falls,2,0.02
+City,Warner Robins,2,0.02
+City,West Allis,2,0.02
+City,Aberdeen,1,0.01
+City,Abilene,1,0.01
+City,Antioch,1,0.01
+City,Arlington Heights,1,0.01
+City,Atlantic City,1,0.01
+City,Bartlett,1,0.01
+City,Baytown,1,0.01
+City,Billings,1,0.01
+City,Cedar Rapids,1,0.01
+City,Champaign,1,0.01
+City,Chapel Hill,1,0.01
+City,Cheyenne,1,0.01
+City,Citrus Heights,1,0.01
+City,Commerce City,1,0.01
+City,Conroe,1,0.01
+City,Conway,1,0.01
+City,Danbury,1,0.01
+City,Davis,1,0.01
+City,Deer Park,1,0.01
+City,Elyria,1,0.01
+City,Glenview,1,0.01
+City,Goldsboro,1,0.01
+City,Grand Island,1,0.01
+City,Hagerstown,1,0.01
+City,Holyoke,1,0.01
+City,Iowa City,1,0.01
+City,Jefferson City,1,0.01
+City,Jupiter,1,0.01
+City,Keller,1,0.01
+City,Kissimmee,1,0.01
+City,La Quinta,1,0.01
+City,Lake Elsinore,1,0.01
+City,Layton,1,0.01
+City,Linden,1,0.01
+City,Lindenhurst,1,0.01
+City,Littleton,1,0.01
+City,Manhattan,1,0.01
+City,Margate,1,0.01
+City,Melbourne,1,0.01
+City,Missoula,1,0.01
+City,Missouri City,1,0.01
+City,Montebello,1,0.01
+City,Murrieta,1,0.01
+City,Norfolk,1,0.01
+City,Normal,1,0.01
+City,Ontario,1,0.01
+City,Orland Park,1,0.01
+City,Ormond Beach,1,0.01
+City,Palatine,1,0.01
+City,Pensacola,1,0.01
+City,Pico Rivera,1,0.01
+City,Port Orange,1,0.01
+City,Portage,1,0.01
+City,Redding,1,0.01
+City,Redwood City,1,0.01
+City,Rochester Hills,1,0.01
+City,Rock Hill,1,0.01
+City,Rogers,1,0.01
+City,Romeoville,1,0.01
+City,Saint Peters,1,0.01
+City,San Luis Obispo,1,0.01
+City,San Mateo,1,0.01
+City,Santa Maria,1,0.01
+City,Springdale,1,0.01
+City,Tinley Park,1,0.01
+City,Vacaville,1,0.01
+City,Waterloo,1,0.01
+City,Waukesha,1,0.01
+City,Whittier,1,0.01
+City,Yucaipa,1,0.01
+State,California,2001,20.022
+State,New York,1128,11.2868
+State,Texas,985,9.8559
+State,Pennsylvania,587,5.8735
+State,Washington,506,5.063
+State,Illinois,492,4.923
+State,Ohio,469,4.6928
+State,Florida,383,3.8323
+State,Michigan,255,2.5515
+State,North Carolina,249,2.4915
+State,Arizona,224,2.2413
+State,Virginia,224,2.2413
+State,Georgia,184,1.8411
+State,Tennessee,183,1.8311
+State,Colorado,182,1.8211
+State,Indiana,149,1.4909
+State,Kentucky,139,1.3908
+State,Massachusetts,135,1.3508
+State,New Jersey,130,1.3008
+State,Oregon,124,1.2407
+State,Wisconsin,110,1.1007
+State,Maryland,105,1.0506
+State,Delaware,96,0.9606
+State,Minnesota,89,0.8905
+State,Connecticut,82,0.8205
+State,Missouri,66,0.6604
+State,Oklahoma,66,0.6604
+State,Alabama,61,0.6104
+State,Arkansas,60,0.6004
+State,Rhode Island,56,0.5603
+State,Mississippi,53,0.5303
+State,Utah,53,0.5303
+State,Louisiana,42,0.4203
+State,South Carolina,42,0.4203
+State,Nevada,39,0.3902
+State,Nebraska,38,0.3802
+State,New Mexico,37,0.3702
+State,Iowa,30,0.3002
+State,New Hampshire,27,0.2702
+State,Kansas,24,0.2401
+State,Idaho,21,0.2101
+State,Montana,15,0.1501
+State,South Dakota,12,0.1201
+State,Vermont,11,0.1101
+State,District of Columbia,10,0.1001
+State,Maine,8,0.08
+State,North Dakota,7,0.07
+State,West Virginia,4,0.04
+State,Wyoming,1,0.01
+Region,West,3203,32.0492
+Region,East,2848,28.4971
+Region,Central,2323,23.2439
+Region,South,1620,16.2097
+Category,Office Supplies,6026,60.2962
+Category,Furniture,2121,21.2227
+Category,Technology,1847,18.4811
+Sub-Category,Binders,1523,15.2391
+Sub-Category,Paper,1370,13.7082
+Sub-Category,Furnishings,957,9.5757
+Sub-Category,Phones,889,8.8953
+Sub-Category,Storage,846,8.4651
+Sub-Category,Art,796,7.9648
+Sub-Category,Accessories,775,7.7547
+Sub-Category,Chairs,617,6.1737
+Sub-Category,Appliances,466,4.6628
+Sub-Category,Labels,364,3.6422
+Sub-Category,Tables,319,3.1919
+Sub-Category,Envelopes,254,2.5415
+Sub-Category,Bookcases,228,2.2814
+Sub-Category,Fasteners,217,2.1713
+Sub-Category,Supplies,190,1.9011
+Sub-Category,Machines,115,1.1507
+Sub-Category,Copiers,68,0.6804

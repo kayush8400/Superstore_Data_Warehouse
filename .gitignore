@@ -1,0 +1,17 @@
+.env
+.venv/
+.local-mysql/
+__pycache__/
+*.py[cod]
+~$*
+Superstore_Data_Warehouse_Submission.zip
+
+*.mp4
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+venv/
+.venv/
